@@ -4,7 +4,7 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-python-telegram-bot = "==20.6"
+python-telegram-bot = "==20.8"
 replicate = "==0.15.4"
 aiohttp = "==3.8.6"
 
